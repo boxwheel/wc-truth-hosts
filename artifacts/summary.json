@@ -1,0 +1,39 @@
+{
+  "hypothesis": "World Cup host advantage is mostly a pre-2002 pattern; from 2002-2022 the average host win-rate gap versus the same-tournament field is near zero.",
+  "decision_rule": "GREEN if the 2002-2022 per-tournament host win-rate gap is below +10 percentage points and the 2010-2022 sensitivity is not positive.",
+  "result": [
+    {
+      "era": "1930-1998",
+      "tournaments": 16,
+      "host_matches": 85,
+      "mean_host_minus_field_win_rate": 0.27473750134409647,
+      "bootstrap_ci_low": 0.16081511932663625,
+      "bootstrap_ci_high": 0.37995091113135193,
+      "mean_goal_diff_gap": 1.1602593409694566
+    },
+    {
+      "era": "2002-2022",
+      "tournaments": 6,
+      "host_matches": 36,
+      "mean_host_minus_field_win_rate": 0.0060850001603881725,
+      "bootstrap_ci_low": -0.18329422765786405,
+      "bootstrap_ci_high": 0.17613768345475664,
+      "mean_goal_diff_gap": -0.12411898588395265
+    },
+    {
+      "era": "2010-2022 sensitivity",
+      "tournaments": 4,
+      "host_matches": 18,
+      "mean_host_minus_field_win_rate": -0.10029085917777715,
+      "bootstrap_ci_low": -0.2935934959349593,
+      "bootstrap_ci_high": 0.01675161497777905,
+      "mean_goal_diff_gap": -0.5878777896161488
+    }
+  ],
+  "n_tournaments": 22,
+  "n_host_team_matches": 121,
+  "multiple_comparisons_family_size": 1,
+  "seed": 20260705,
+  "dataset": "piterfm/fifa-football-world-cup",
+  "source_file": "matches_1930_2022.csv"
+}
